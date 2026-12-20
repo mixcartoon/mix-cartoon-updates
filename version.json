@@ -14,5 +14,6 @@
     "Contrôles de sécurité avant installation (SHA-256, package, version et signature) et installation via Android.",
     "Interface adaptée à Android TV : télécommande, RTL arabe/français et mise à jour obligatoire avec solution de secours.",
     "Catalogue, recherche, favoris et lecteur vidéo inchangés."
-  ]
+  ],
+  "signature": "MEUCIQDQqNWI/anpQ1ujL0dz1imhE/dJZnmAa5pCIXNcuzgveAIgE3gYT5AbVIfRoyum9YY/7AX0MS85SrNlPgSwE/Ix+UA="
 }
