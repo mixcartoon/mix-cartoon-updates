@@ -1,18 +1,18 @@
 {
   "app_name": "Mix Cartoon",
   "package_name": "com.mixcartoon.tv",
-  "version_name": "1.6.0-beta",
-  "version_code": 18,
+  "version_name": "1.6.1-beta",
+  "version_code": 19,
   "minimum_supported_version": 16,
-  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.6.0/Mix.Cartoon.v1.6.0-beta.apk",
-  "apk_size": 5453663,
-  "sha256": "0afca8555b1ecf350855b429abfd9608a69a98ba0af353c3ad515a143af0671f",
+  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.6.1/Mix.Cartoon.v1.6.1-beta.apk",
+  "apk_size": 5453651,
+  "sha256": "d5eaa87798da491da47abac44e047a2c69d066a99dcdb03c4358da0c1c7002f2",
   "mandatory": false,
   "changelog": [
-    "Nouvelle ligne « Continuer à regarder » sur l'accueil, avant les favoris, pour reprendre les épisodes commencés.",
-    "Nouvelle notification de mise à jour rouge et or : icône de l'application, progression en Mo jusqu'à la taille totale de l'APK et boutons centrés.",
-    "L'accueil s'atténue partiellement pendant l'affichage de la notification de mise à jour.",
-    "Lecture automatique de l'épisode suivant avec un bouton icône dans le lecteur pour l'activer ou la désactiver."
+    "Fiabilité des mises à jour : la confirmation d'installation est différée au retour au premier plan sur Android 10 et versions ultérieures, avec un délai adapté.",
+    "Après un échec d'installation, l'APK déjà vérifié est conservé pour réessayer sans le retélécharger ; les fichiers temporaires anciens sont nettoyés au démarrage.",
+    "Reprise renforcée après une coupure réseau ou un stockage plein, et vérification manuelle des mises à jour plus fiable.",
+    "Repli vers les réglages de l'application lorsque l'écran d'autorisation d'installation n'est pas disponible sur certains boîtiers TV."
   ],
-  "signature": "MEUCIQDIKXAgkvE2mFZpgN/amBgfNZ2reSRwQFLza9EABMutcAIgapHniMngZiAIwiW3B4U5jkmdS70OlhSbPgQ8cxvjRYU="
+  "signature": "MEYCIQCPoIkGEVWmjxJXYKPxMbtR4UV4q5sTgKZom23dP8EZcwIhAONKmjOfaFr02giO9fOhIDsgJaLI0d8cOeSR24Qpt0h9"
 }
