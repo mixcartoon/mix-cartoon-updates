@@ -1,20 +1,20 @@
 {
   "app_name": "Mix Cartoon",
   "package_name": "com.mixcartoon.tv",
-  "version_name": "1.4.12",
-  "version_code": 21,
+  "version_name": "1.4.14",
+  "version_code": 23,
   "minimum_supported_version": 16,
-  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.4.12/Mix.Cartoon.v1.4.12.apk",
-  "apk_size": 5470725,
-  "sha256": "4e5e4134f7f96d18023e515fc6cea04284b41f12b5d4f28d4bfd08eb5451f045",
+  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.4.14/Mix.Cartoon.v1.4.14.apk",
+  "apk_size": 5470710,
+  "sha256": "8c4b46a33251b10452a5a429b728b49fab0e072892db4c9eb19bf29ea0967fdf",
   "mandatory": false,
   "changelog": [
-    "ar: تحديث إلزامي عند فتح التطبيق مع أيقونة تنبيه حمراء في الرئيسية.",
-    "ar: طلب أذونات التخزين عند الحاجة وحفظ التحديث في مجلد التنزيلات.",
-    "ar: تحسين إدارة التخزين والاستجابة وانتقالات الواجهة.",
-    "fr: Mise à jour obligatoire à l'ouverture avec icône rouge de notification sur l'accueil.",
-    "fr: Demande des permissions de stockage à l'ouverture et lors d'une mise à jour.",
-    "fr: Gestion du stockage, réactivité et transitions d'interface optimisées."
+    "ar: إصلاح بدء التثبيت على أندرويد 8 (أجهزة Samsung وغيرها) باستخدام الواجهة الرسمية لتثبيت الحزم.",
+    "ar: رسائل واضحة عند رفض أو حظر التثبيت مع الاحتفاظ بملف التحديث المحمّل لإعادة المحاولة.",
+    "ar: استئناف التثبيت تلقائيًا بعد منح إذن تثبيت التطبيقات دون إعادة تنزيل الملف.",
+    "fr: Correction du démarrage de l'installation sur Android 8 (Samsung notamment) via l'API officielle PackageInstaller.",
+    "fr: Messages explicites en cas de refus ou de blocage de l'installation, avec conservation de l'APK vérifié pour réessayer.",
+    "fr: Reprise automatique de l'installation après autorisation « Installer des applications inconnues », sans nouveau téléchargement."
   ],
-  "signature": "MEYCIQDO9DnnNjQybR6CFHgfaEzAhDUdwG7gWqgEP3w3tH+rQgIhALJuIYtIZExevr8aH6MiVEta7wO9gckEv2LIENluvFQn"
+  "signature": "MEUCIFeOFhPcgsh56hwZlKrcjEWv6LHDa19NKJleXUYnUnxkAiEA0KWg65tv9STxLdwp4fpOeJX3EcGGtv/kxANZZB5aKVg="
 }
