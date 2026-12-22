@@ -1,20 +1,20 @@
 {
   "app_name": "Mix Cartoon",
   "package_name": "com.mixcartoon.tv",
-  "version_name": "1.4.11",
-  "version_code": 20,
+  "version_name": "1.4.12",
+  "version_code": 21,
   "minimum_supported_version": 16,
-  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.4.11/Mix.Cartoon.v1.4.11.apk",
-  "apk_size": 5454269,
-  "sha256": "e0c7789ab75c665d593777660cf6ab561d80fecdccf5166d6c2fdf8881c0e2a4",
+  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.4.12/Mix.Cartoon.v1.4.12.apk",
+  "apk_size": 5470725,
+  "sha256": "4e5e4134f7f96d18023e515fc6cea04284b41f12b5d4f28d4bfd08eb5451f045",
   "mandatory": false,
   "changelog": [
-    "ar: تحسين الأداء وسلاسة التطبيق.",
-    "ar: إصلاح عرض «متابعة المشاهدة» وشاشة التحميل.",
-    "ar: إضافة زر اختيار جودة الفيديو في المشغّل.",
-    "fr: Amélioration des performances et de la fluidité.",
-    "fr: Correction de l'affichage dans « Continuer à regarder » et de l'écran de chargement.",
-    "fr: Ajout du sélecteur de qualité vidéo dans le lecteur."
+    "ar: تحديث إلزامي عند فتح التطبيق مع أيقونة تنبيه حمراء في الرئيسية.",
+    "ar: طلب أذونات التخزين عند الحاجة وحفظ التحديث في مجلد التنزيلات.",
+    "ar: تحسين إدارة التخزين والاستجابة وانتقالات الواجهة.",
+    "fr: Mise à jour obligatoire à l'ouverture avec icône rouge de notification sur l'accueil.",
+    "fr: Demande des permissions de stockage à l'ouverture et lors d'une mise à jour.",
+    "fr: Gestion du stockage, réactivité et transitions d'interface optimisées."
   ],
-  "signature": "MEQCIA0EmR8aeGKtlKE63FOrjCYIxn7Zs4NtwjC0hZgDx7R5AiAdeEGPaPy4jtdLPq7+M5eidhGITTmKf02uZN0hhERrvg=="
+  "signature": "MEYCIQDO9DnnNjQybR6CFHgfaEzAhDUdwG7gWqgEP3w3tH+rQgIhALJuIYtIZExevr8aH6MiVEta7wO9gckEv2LIENluvFQn"
 }
