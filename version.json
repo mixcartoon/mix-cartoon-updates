@@ -1,20 +1,20 @@
 {
   "app_name": "Mix Cartoon",
   "package_name": "com.mixcartoon.tv",
-  "version_name": "1.4.14",
-  "version_code": 23,
-  "minimum_supported_version": 16,
-  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.4.14/Mix.Cartoon.v1.4.14.apk",
-  "apk_size": 5470710,
-  "sha256": "8c4b46a33251b10452a5a429b728b49fab0e072892db4c9eb19bf29ea0967fdf",
+  "version_name": "1.5.0",
+  "version_code": 24,
+  "minimum_supported_version": 23,
+  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.5.0/Mix.Cartoon.v1.5.0.apk",
+  "apk_size": 5470722,
+  "sha256": "f7d0c76b80564ecf50b57cec86c025a100cda8c37098cfc67c97b8c4ef28a515",
   "mandatory": false,
   "changelog": [
-    "ar: إصلاح بدء التثبيت على أندرويد 8 (أجهزة Samsung وغيرها) باستخدام الواجهة الرسمية لتثبيت الحزم.",
-    "ar: رسائل واضحة عند رفض أو حظر التثبيت مع الاحتفاظ بملف التحديث المحمّل لإعادة المحاولة.",
-    "ar: استئناف التثبيت تلقائيًا بعد منح إذن تثبيت التطبيقات دون إعادة تنزيل الملف.",
-    "fr: Correction du démarrage de l'installation sur Android 8 (Samsung notamment) via l'API officielle PackageInstaller.",
-    "fr: Messages explicites en cas de refus ou de blocage de l'installation, avec conservation de l'APK vérifié pour réessayer.",
-    "fr: Reprise automatique de l'installation après autorisation « Installer des applications inconnues », sans nouveau téléchargement."
+    "ar: واجهة تحديث جديدة كليًا للتفزيون مع تحكم بجهاز التحكم، نسبة التقدم والسرعة والحجم وحالات واضحة.",
+    "ar: إجباري أو اختياري حسب أقل إصدار مدعوم؛ حجب فوري للإصدارات القديمة مع إعادة المحاولة دون تجاوز.",
+    "ar: تحسين الأداء والذاكرة والتنظيف الآمن للذاكرة المؤقتة، ونشر آلي موقّع عبر GitHub Releases.",
+    "fr: Nouvelle interface de mise à jour TV avec navigation télécommande, pourcentage, vitesse, taille et états distincts.",
+    "fr: Mise à jour obligatoire ou facultative selon la version minimale prise en charge, sans aucun contournement.",
+    "fr: Performances, cache disque et publication GitHub automatisée avec manifeste version.json signé et vérifié."
   ],
-  "signature": "MEUCIFeOFhPcgsh56hwZlKrcjEWv6LHDa19NKJleXUYnUnxkAiEA0KWg65tv9STxLdwp4fpOeJX3EcGGtv/kxANZZB5aKVg="
+  "signature": "MEUCIQDse//l+AFgPUb25k92uTNWz6lxijCi3swXIsFc6/auCwIgJ5fvUw/SFqjYj2SyEpgtZB+l2KkUSYlRGj4lk8jaxdE="
 }
