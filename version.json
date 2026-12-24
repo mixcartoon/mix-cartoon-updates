@@ -1,20 +1,17 @@
 {
   "app_name": "Mix Cartoon",
   "package_name": "com.mixcartoon.tv",
-  "version_name": "1.0.1",
-  "version_code": 25,
-  "minimum_supported_version": 23,
-  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.0.1/Mix.Cartoon.v1.0.1.apk",
-  "apk_size": 5487089,
-  "sha256": "4ee0a0d7ba98cb865c9c064e714820aef1740f961860872c3b432b04ea845900",
+  "version_name": "1.0.2",
+  "version_code": 26,
+  "minimum_supported_version": 26,
+  "apk_url": "https://github.com/sabiryoussef1999/mix-cartoon-updates/releases/download/v1.0.2/Mix.Cartoon.v1.0.2.apk",
+  "apk_size": 5487092,
+  "sha256": "b35e473ea10dd737ad93cc132dba22b44974bf55f23187e6824841b3a97fd67d",
   "mandatory": false,
   "changelog": [
-    "ar: تنقّل أسهل وأكثر استجابة بجهاز التحكم في جميع الاتجاهات، مع العودة إلى آخر مكان لك في الشاشة الرئيسية.",
-    "ar: بداية أسرع: يظهر المحتوى المحفوظ فورًا ثم يتحدّث في الخلفية، مع تجربة أكثر استقرارًا عند ضعف الاتصال.",
-    "ar: قسم جديد «قد يعجبك أيضًا» في صفحة العمل يجمع أفلامًا ومسلسلات مشابهة، مع بقاء قسم «الحلقات» للمسلسلات.",
-    "fr: Navigation plus fluide et réactive à la télécommande dans toutes les directions, avec retour à votre dernier emplacement sur l’accueil.",
-    "fr: Démarrage plus rapide : les contenus enregistrés s’affichent immédiatement puis s’actualisent en arrière-plan, avec une expérience plus fiable hors ligne.",
-    "fr: Nouvelle section « Vous pouvez voir également » sur les fiches cartoons, mélangeant films et séries similaires tout en conservant « Épisodes » pour les séries."
+    "ar: تحديث 1.0.2: تسجيل الدخول إلزامي برمز 2727، حظر النسخ القديمة، زر قناة Telegram في «حول»، إعدادات جديدة للتحكم في الحركات والتأثيرات، اقتراحات أفلام ومسلسلات بنفس الشكل، واختيار الحلقات مع متابعة المشاهدة.",
+    "fr: Mise à jour 1.0.2 : connexion obligatoire par code 2727, blocage des versions obsolètes, bouton Telegram dans « À propos », nouveaux réglages avec activation des animations et effets, suggestions films et séries au format habituel et sélecteur d'épisodes depuis « Continuer à regarder ».",
+    "en: Update 1.0.2: mandatory sign-in with code 2727, outdated versions blocked, Telegram button in About, new Settings with animations and visual effects toggle, movie and series suggestions in the usual format, and episode picker from Continue Watching."
   ],
-  "signature": "MEUCIQDTtWkJNBHbp4SjfaZBGwpBfHnKGGJv7ofgfxe91Mp00AIgS9rG66EOteBML1EzjtGp3d1v0nUzsH+jnPs8oLr5T3g="
+  "signature": "MEYCIQCSFDAUjbPyRfLi7oPmbZmrI9jtbXzwDv1fTtYVQmA8rQIhAJauEf28fpGOYxWAHvlTaLXx2TowG0iVy/svwpOgHZ4I"
 }
